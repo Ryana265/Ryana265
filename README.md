@@ -19,6 +19,3 @@ I enjoy turning ideas into clean, fast, well-built products, from the first wire
 - ⚙️ Backend: Python, FastAPI, Node.js, Express.js & REST APIs
 - 🗄️ Databases: PostgreSQL, MySQL, MongoDB & Pinecone
 - 🔄 Backend Engineering: Async Programming, Background Workers, Queues, Authentication & API Integration
-- 🏗️ System Design: Scalable Architecture, Microservices, Database Design & Production Deployment
-- 📊 AI Engineering: Model Evaluation, Prompt Engineering, Tokenization, KV Cache & LLM Optimization
-- 🎯 Technical Interviews: Full-Stack Development, AI/ML Engineering & System Design
