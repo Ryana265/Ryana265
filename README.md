@@ -10,8 +10,6 @@ I enjoy turning ideas into clean, fast, well-built products, from the first wire
 
 🎓 **B.Tech in Computer Science & Engineering**, St. Joseph's College of Engineering and Technology, Palai
 
-📬 **Reach out:** [Mail me](mailto:YOUR-EMAIL) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN)
-
 💬 **Ask me about:**
 
 - 🤖 Generative AI, LLMs & Machine Learning
