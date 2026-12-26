@@ -4,9 +4,7 @@
 
 👩🏻‍💻 &nbsp;•&nbsp; 🎓 &nbsp;•&nbsp; 🚀
 
-I enjoy turning ideas into clean, fast, well-built products, from the first wireframe to the final deploy. Hence my tagline:
-
-> **"Designing Interfaces; Engineering Solutions"**
+I enjoy turning ideas into clean, fast, well-built products, from the first wireframe to the final deploy. 
 
 ---
 
