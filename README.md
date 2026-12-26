@@ -14,11 +14,16 @@ I enjoy turning ideas into clean, fast, well-built products, from the first wire
 
 💬 **Ask me about:**
 
-- ⚛️ React, Next.js & the modern frontend
-- 🟢 Node.js, Express & REST APIs
-- 💙 TypeScript & JavaScript
-- 🎨 Tailwind CSS, MUI & UI design in Figma
-- 🗄️ MongoDB & MySQL
+- 🤖 Generative AI, LLMs & Machine Learning
+- 🧠 Agentic AI, LangChain, LangGraph & Agentic RAG
+- 🔍 RAG, Embeddings, Vector Databases & Semantic Search
+- ⚛️ Frontend: React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS & Material UI
+- ⚙️ Backend: Python, FastAPI, Node.js, Express.js & REST APIs
+- 🗄️ Databases: PostgreSQL, MySQL, MongoDB & Pinecone
+- 🔄 Backend Engineering: Async Programming, Background Workers, Queues, Authentication & API Integration
+- 🏗️ System Design: Scalable Architecture, Microservices, Database Design & Production Deployment
+- 📊 AI Engineering: Model Evaluation, Prompt Engineering, Tokenization, KV Cache & LLM Optimization
+- 🎯 Technical Interviews: Full-Stack Development, AI/ML Engineering & System Design
 
 ⚡ **Fun fact:** YOUR-FUN-FACT-HERE
 
